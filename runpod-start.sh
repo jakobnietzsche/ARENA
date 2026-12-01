@@ -4,7 +4,7 @@ set -euo pipefail
 REPO_URL="https://github.com/jakobnietzsche/ARENA.git"
 REPO_BRANCH="${REPO_BRANCH:-linear-probes}"
 REPO_DIR="/workspace/ARENA_3.0"
-GLOBAL_DIR="/workspace-global"
+GLOBAL_DIR="/workspace"
 VENV_DIR="/opt/arena-venv"
 
 # Clone repository
