@@ -39,8 +39,7 @@ print(f"Using Python {sys.version.split()[0]}")
 
 # Install dependencies
 "$PYTHON" -m pip install --upgrade pip setuptools wheel
-# The course's CircuitsVis build requires NumPy 1.x. PyArrow 26 requires NumPy 2.
-"$PYTHON" -m pip install -r requirements.txt 'pyarrow<26'
+"$PYTHON" -m pip install -r requirements.txt
 
 # Register Jupyter kernel
 "$PYTHON" -m ipykernel install --user \
